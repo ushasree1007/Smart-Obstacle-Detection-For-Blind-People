@@ -19,4 +19,8 @@ Mini Project 1
                    • Power System and Stick Mount �
           Objective:
                   The primary goal of this project is to help visually impaired individuals walk safely and independently by using AI-powered obstacle detection and guidance.
-                  
+          Video & Image Links : 
+             https://github.com/user-attachments/assets/7b41a64f-2ce8-4c15-8a6b-5072ada6e2dc
+![Image](https://github.com/user-attachments/assets/f34c7d58-bee1-4945-a37d-22bcccc955a4)
+![Image](https://github.com/user-attachments/assets/0064fd8f-045a-42f3-8288-add7c098fbd9)
+![Image](https://github.com/user-attachments/assets/a9c5e846-a586-4622-8ac6-fccb536beb16)
